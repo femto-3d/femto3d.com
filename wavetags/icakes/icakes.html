@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>icakes - Digital Card</title>
+    <title>IRSHAD ZAHIRULLAH - Digital Card</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="icon" type="image/png" href="femtosite.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
@@ -25,8 +25,8 @@
 
         <!-- Company Name -->
         <div class="mt-10">
-            <h1 class="text-2xl font-bold text-gray-900">ICAKES</h1>
-            <p class="text-gray-500 text-sm">Where cake meets art</p>
+            <h1 class="text-2xl font-bold text-gray-900">IRSHAD ZAHIRULLAH</h1>
+            <p class="text-gray-500 text-sm">Director icakes</p>
         </div>
 
 
@@ -39,7 +39,7 @@
         <!-- Contact Icons -->
         <div class="grid grid-cols-3 gap-3 mt-6 text-sm text-gray-700">
             <a href="https://www.instagram.com/icakeslondon" target="_blank" class="flex flex-col items-center hover:text-red-500"><i class="fab fa-instagram text-xl"></i> Instagram</a>
-            <a href="https://wa.me/447493727667" class="flex flex-col items-center hover:text-green-500"><i class="fab fa-whatsapp text-xl"></i>Whatsapp</a>
+            <a href="https://wa.me/447473153443" class="flex flex-col items-center hover:text-green-500"><i class="fab fa-whatsapp text-xl"></i>Whatsapp</a>
             <!-- <a href="tel:04362 450885" class="flex flex-col items-center hover:text-green-500"><i class="fas fa-phone text-xl"></i> Office</a> -->
             <a href="https://i-cakes.co.uk" target="_blank" class="flex flex-col items-center hover:text-red-500"><i class="fas fa-globe text-xl"></i> Website</a>
         </div>
@@ -55,6 +55,12 @@
             <a href="https://maps.app.goo.gl/3wBRMAT8xdTXXUfR8" target="_blank" class="hover:text-blue-500">
                 <p>22A Woodford Ave <br><strong>Gants Hill | Ilford | IG2 6XG | UK</strong></p></a>
             <a href="tel: 020 3441 1750" class="flex flex-col items-center hover:text-blue-500">Tel: 020 3441 1750</a>
+        </div>
+
+        <div class="mt-6 text-gray-700 text-sm">
+            <a href="https://share.google/QHImn3dt2gvmdKuCe" target="_blank" class="hover:text-blue-500">
+                <p>15 Bellegrove Rd<br><strong>Welling | DA16 3PA | UK</strong></p></a>
+            <a href="tel:+442081754815" class="flex flex-col items-center hover:text-blue-500">Tel: +44 20 8175 4815</a>
         </div>
 
         <div class="mt-6 text-gray-700 text-sm">
@@ -124,15 +130,19 @@
             function downloadVCard() {
     const vCardData = `BEGIN:VCARD
 VERSION:3.0
-N:london;icakes;;;
-ORG:Cake shop
-TEL;TYPE=Whatsapp,voice:+447493727667
+N:Zahirullah;Irshad;;;
+FN:Irshad Zahirullah
+ORG:icakes
+TITLE:Director
+TEL;TYPE=CELL,voice:+447473153443
 TEL;TYPE=Ilford,voice:+442089116111
 TEL;TYPE=Gantshill,voice:+442034411750
+TEL;TYPE=Welling,voice:+442081754815
 EMAIL:info@i-cakes.co.uk
 URL:https://i-cakes.co.uk
 ADR;TYPE=Cranbrook:;;40 Cranbrook Road;Ilford;;IG1 4NF;UK
 ADR;TYPE=Gants Hill:;;22A Woodford Ave;Gants Hill;Ilford;IG2 6XG;UK
+ADR;TYPE=Welling:;;15 Bellegrove Rd;Welling;;DA16 3PA;UK
 X-SOCIALPROFILE;TYPE=Facebook:https://www.facebook.com/icakeslondon
 X-SOCIALPROFILE;TYPE=Instagram:https://www.instagram.com/icakeslondon
 END:VCARD`;
@@ -140,7 +150,7 @@ END:VCARD`;
     const blob = new Blob([vCardData], { type: 'text/vcard' });
     const link = document.createElement('a');
     link.href = URL.createObjectURL(blob);
-    link.download = 'icakes.vcf';
+    link.download = 'irshad_zahirullah.vcf';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -150,8 +160,8 @@ END:VCARD`;
         function shareCard() {
             if (navigator.share) {
                 navigator.share({
-                    title: 'icakes Digital Card',
-                    text: 'Check out icakes\'s business card.',
+                    title: 'IRSHAD ZAHIRULLAH Digital Card',
+                    text: 'Check out IRSHAD ZAHIRULLAH\'s business card.',
                     url: window.location.href
                 }).catch(err => console.log('Sharing failed', err));
             } else {
